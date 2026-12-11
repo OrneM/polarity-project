@@ -1,6 +1,6 @@
 # Polarity Studio ✨
 
-Bienvenido al repositorio oficial de **Polarity Studio**, una academia especializada en Pole Dance (Pole Sport, Exotic Pole, Giratorio), Pilates Mat, Flexibilidad, Zumba y más. 
+Bienvenido al repositorio oficial de **Polarity Studio**, una academia especializada en Pole Sport, Pole Giratorio e Instructorado de Pole Inicial, con sedes en San Justo (La Matanza) y Núñez (CABA). 
 
 Nuestro objetivo fue diseñar una plataforma web que refleje nuestra esencia: un espacio climatizado y de contención donde se entrena con energía, pasión y una estética **"Tech-Kawaii"** (colores oscuros con acentos neón en fucsia y violeta).
 
@@ -68,7 +68,7 @@ src/
 ├── components/     # Componentes modulares y reutilizables de React.
 │   ├── About/      # Sección de "¿Quiénes somos?"
 │   ├── Chatbot/    # PolarityBot: Widget flotante de IA con conexión a Gemini.
-│   ├── Classes/    # Grilla de clases ofrecemos (Pole, Exotic, Pilates, etc.)
+│   ├── Classes/    # Clases que ofrecemos (Pole Sport, Pole Giratorio, Instructorado)
 │   ├── Hero/       # Portada principal de la web con call-to-action.
 │   └── Instructors/# Perfiles de nuestro equipo de instructoras.
 ├── App.jsx         # Componente raíz que ensambla las secciones de la página.
@@ -90,4 +90,4 @@ El diseño se centra en la estética **Neon / Tech-Kawaii**:
 ## ☁️ Despliegue (Deploy) y SEO
 
 - **Despliegue:** El proyecto está configurado para ser desplegado automáticamente en **Vercel** (`polarity-studio.vercel.app`). La configuración base en `vite.config.js` está optimizada para publicarse en la raíz del dominio principal. Asegúrate de configurar la variable `VITE_GEMINI_API_KEY` en los ajustes (Environment Variables) de Vercel para que el bot de IA funcione en producción.
-- **SEO & Metadatos:** El sitio cuenta con metadatos optimizados para SEO Local (Zona Oeste, Castelar), incluyendo etiquetas Open Graph para previsualizaciones ricas en redes sociales (WhatsApp, Instagram), Twitter Cards y Structured Data (JSON-LD) de negocio local.
+- **SEO & Metadatos:** El sitio cuenta con metadatos optimizados para SEO Local (San Justo, La Matanza y Núñez, CABA), incluyendo etiquetas Open Graph para previsualizaciones ricas en redes sociales (WhatsApp, Instagram), Twitter Cards y Structured Data (JSON-LD) de negocio local.

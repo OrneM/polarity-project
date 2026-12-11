@@ -18,8 +18,8 @@ function PromoBanner() {
             animation: 'gradientFlow 5s ease infinite'
         }}>
             <div className="promo-marquee">
-                <span className="me-4">✨ EN MARZO APROVECHÁ LA PROMO 2X1 PARA NUEVOS ALUMNOS! ✨ Consultar horarios disponibles</span>
-                <span className="me-4">✨ EN MARZO APROVECHÁ LA PROMO 2X1 PARA NUEVOS ALUMNOS! ✨ Consultar horarios disponibles</span>
+                <span className="me-4">✨ LAS PRIMERAS 15 ALUMNAS SON PARTE DE ESTA HISTORIA DESDE EL COMIENZO ✨ 🎁 BENEFICIO DE LANZAMIENTO · 💜 PRECIO PROMO EL PRIMER MES · PRIORIDAD PARA ELEGIR HORARIOS</span>
+                <span className="me-4">✨ LAS PRIMERAS 15 ALUMNAS SON PARTE DE ESTA HISTORIA DESDE EL COMIENZO ✨ 🎁 BENEFICIO DE LANZAMIENTO · 💜 PRECIO PROMO EL PRIMER MES · PRIORIDAD PARA ELEGIR HORARIOS</span>
             </div>
 
             <style>{`
@@ -31,7 +31,7 @@ function PromoBanner() {
                 .promo-marquee {
                     display: inline-block;
                     white-space: nowrap;
-                    animation: marquee 20s linear infinite;
+                    animation: marquee 35s linear infinite;
                 }
                 @keyframes marquee {
                     0% { transform: translateX(0); }

@@ -2,13 +2,12 @@ import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import heroOriginImg from '../../assets/hero origin.jpg';
-import { FaWhatsapp } from 'react-icons/fa';
 
 function Hero() {
     const HeroButtons = () => (
         <div className="d-flex flex-column flex-md-row gap-3 justify-content-center justify-content-lg-start">
             <a
-                href="https://reservaclase.com/polarityestudio/index.php"
+                href="https://wa.me/5491123885491?text=Hola!%20Quiero%20comenzar"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn rounded-pill px-4 py-2 fw-bold text-white d-flex align-items-center justify-content-center hero-btn-hover"
@@ -22,24 +21,6 @@ function Hero() {
                 }}
             >
                 Reservá tu clase
-            </a>
-
-            <a
-                href="https://wa.me/5491123885491"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn rounded-pill px-4 py-2 fw-bold text-white d-flex align-items-center justify-content-center hero-btn-hover"
-                style={{
-                    backgroundColor: '#25D366',
-                    border: 'none',
-                    fontSize: '1rem',
-                    boxShadow: '0 4px 10px rgba(0, 0, 0, 0.3)',
-                    textTransform: 'uppercase',
-                    letterSpacing: '1px'
-                }}
-            >
-                <FaWhatsapp className="me-2 fs-4" />
-                Hablá con nosotros
             </a>
         </div>
     );
@@ -57,8 +38,8 @@ function Hero() {
                             </h1>
                             <div className="hero-subtitle mb-4">
                                 <p className="m-0">
-                                    Tu espacio para conectar y brillar en Zona Oeste. <br className="d-none d-md-block" />
-                                    Desde Pole Sport y Exotic hasta Zumba, Pilates y más. <br className="d-none d-md-block" />
+                                    Clases de Pole Sport y Pole Giratorio en San Justo y Núñez. <br className="d-none d-md-block" />
+                                    Con Mariel Medina, campeona Pole Art Master 40 en Pole & Shine 2026. <br className="d-none d-md-block" />
                                     Unite a una comunidad real que celebra cada uno de tus logros.
                                 </p>
                             </div>

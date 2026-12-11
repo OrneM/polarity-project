@@ -3,11 +3,8 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import Card from 'react-bootstrap/Card';
 import sportImg from '../../assets/sport.jpg';
-import exoticImg from '../../assets/exotic.jpg';
-import zumbaImg from '../../assets/zumba.png';
 import giratorioImg from '../../assets/giratorio.jpg';
-import pilatesImg from '../../assets/pilates.jpg';
-import flexibilidadImg from '../../assets/flexibilidad.png';
+import instructoradoImg from '../../assets/mariel-pole.jpg';
 
 const classesData = [
     {
@@ -21,25 +18,23 @@ const classesData = [
         img: sportImg
     },
     {
-        title: "Exotic Pole",
-        description: "Explora tu lado sensual. Coreografías con zapatos y mucho estilo.",
-        img: exoticImg
-    },
-    {
-        title: "Flexibilidad",
-        description: "Mejora tu rango de movimiento para trucos más avanzados y prevención de lesiones.",
-        img: flexibilidadImg
-    },
-    {
-        title: "Pilates Mat",
-        description: "Fortalece tu centro, mejora tu postura y trabaja el control corporal. Ideal para complementar tu entrenamiento.",
-        img: pilatesImg
-    },
-    {
-        title: "Zumba",
-        description: "Ritmo, fitness y diversión en cada clase. Vení a bailar, sudar y llenarte de la mejor energía con nuestra profe Vany.",
-        img: zumbaImg
+        title: "Instructorado de Pole Inicial",
+        description: "Formate como instructora de pole inicial. Aprendé a enseñar las bases con técnica, seguridad y metodología.",
+        img: instructoradoImg
     }
+];
+
+const instructoradoForWho = [
+    "Tenés al menos 6 meses de práctica en Pole.",
+    "Querés construir herramientas reales para guiar a otras personas.",
+    "Te interesa el movimiento, la técnica y el acompañamiento consciente."
+];
+
+const instructoradoTopics = [
+    { title: "Técnica y biomecánica", text: "del movimiento." },
+    { title: "Metodología", text: "Cómo planificar y adaptar clases." },
+    { title: "Comunicación y acompañamiento", text: "Cómo guiar con claridad y empatía." },
+    { title: "Seguimiento y correcciones", text: "Para ver y hacer ver." }
 ];
 
 function Classes() {
@@ -49,7 +44,7 @@ function Classes() {
                 <h2 className="text-center display-4 fw-bold mb-5 text-white">NUESTRAS <span className="text-neon-gradient">CLASES</span></h2>
                 <Row className="justify-content-center">
                     {classesData.map((cls, idx) => (
-                        <Col md={6} lg={3} className="mb-4" key={idx}>
+                        <Col md={6} lg={4} className="mb-4" key={idx}>
                             <Card className="h-100 bg-black border-secondary text-white shadow-sm hover-effect">
                                 <Card.Img variant="top" src={cls.img} style={{ aspectRatio: '1 / 1', objectFit: 'cover', opacity: 0.8 }} />
                                 <Card.Body>
@@ -64,25 +59,32 @@ function Classes() {
                 </Row>
 
                 <div className="mt-5 pt-4">
-                    <h3 className="text-center text-white-50 mb-4" style={{ letterSpacing: '2px', fontSize: '1.5rem' }}>PRÓXIMAMENTE</h3>
+                    <h3 className="text-center fw-bold text-white mb-5">
+                        INSTRUCTORADO DE <span className="text-neon-gradient">POLE INICIAL</span>
+                    </h3>
                     <Row className="justify-content-center">
-
-                        <Col md={5} lg={4} className="mb-3">
-                            <div className="p-4 border border-secondary rounded text-center" style={{ background: 'rgba(255, 255, 255, 0.05)' }}>
-                                <h4 className="fw-bold text-white mb-2">Entrenamiento Funcional</h4>
-                                <p className="text-white-50 m-0">Mejora tu resistencia y fuerza para el día a día.</p>
+                        <Col md={6} lg={5} className="mb-4">
+                            <div className="h-100 p-4 rounded-4" style={{ background: 'linear-gradient(160deg, rgba(138, 43, 226, 0.35), rgba(0, 0, 0, 0.6))', border: '1px solid rgba(255, 0, 204, 0.4)' }}>
+                                <h4 className="fw-bold text-white mb-4">¿PARA QUIÉN ES ESTE CURSO?</h4>
+                                <ul className="list-unstyled mb-0">
+                                    {instructoradoForWho.map((item, i) => (
+                                        <li key={i} className="d-flex mb-3 text-white">
+                                            <span className="text-neon-pink me-3">✔</span>
+                                            <span>{item}</span>
+                                        </li>
+                                    ))}
+                                </ul>
                             </div>
                         </Col>
-                        <Col md={5} lg={4} className="mb-3">
-                            <div className="p-4 border border-secondary rounded text-center" style={{ background: 'rgba(255, 255, 255, 0.05)' }}>
-                                <h4 className="fw-bold text-white mb-2">Danza Jazz</h4>
-                                <p className="text-white-50 m-0">Expresión, técnica y fluidez. Conectá con la música a través del movimiento.</p>
-                            </div>
-                        </Col>
-                        <Col md={5} lg={4} className="mb-3">
-                            <div className="p-4 border border-secondary rounded text-center" style={{ background: 'rgba(255, 255, 255, 0.05)' }}>
-                                <h4 className="fw-bold text-white mb-2">Aro (Lira)</h4>
-                                <p className="text-white-50 m-0">Acrobacia aérea, fuerza y arte en suspensión.</p>
+                        <Col md={6} lg={5} className="mb-4">
+                            <div className="h-100 p-4 rounded-4" style={{ background: 'rgba(255, 255, 255, 0.05)', border: '1px solid rgba(138, 43, 226, 0.5)' }}>
+                                <h4 className="fw-bold text-white mb-4">Vamos a trabajar en cada encuentro:</h4>
+                                {instructoradoTopics.map((topic, i) => (
+                                    <div key={i} className="mb-3 p-3 rounded-3 bg-black">
+                                        <div className="fw-bold text-neon-pink text-uppercase">{topic.title}</div>
+                                        <div className="text-white-50">{topic.text}</div>
+                                    </div>
+                                ))}
                             </div>
                         </Col>
                     </Row>
