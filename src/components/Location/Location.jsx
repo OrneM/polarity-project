@@ -9,16 +9,14 @@ const sedes = [
         street: 'Av. Cabildo 3461',
         area: 'Núñez, CABA',
         days: 'Miércoles y viernes',
-        query: 'Av Cabildo 3461, Nuñez, CABA, Argentina',
-        featured: true
+        query: 'Av Cabildo 3461, Nuñez, CABA, Argentina'
     },
     {
         name: 'Sede San Justo',
         street: 'Arieta 3461',
         area: 'San Justo, La Matanza',
         days: 'Lunes, martes y jueves',
-        query: 'Arieta 3461, San Justo, La Matanza, Buenos Aires, Argentina',
-        featured: false
+        query: 'Arieta 3461, San Justo, La Matanza, Buenos Aires, Argentina'
     }
 ];
 
@@ -31,12 +29,12 @@ function Location() {
                 </h2>
                 <Row className="justify-content-center g-4">
                     {sedes.map((sede) => (
-                        <Col lg={sede.featured ? 7 : 5} key={sede.name}>
+                        <Col lg={6} key={sede.name}>
                             <div
                                 className="h-100 d-flex flex-column rounded-4 overflow-hidden bg-dark"
                                 style={{
-                                    border: sede.featured ? '2px solid rgba(255, 0, 204, 0.8)' : '1px solid rgba(255, 255, 255, 0.15)',
-                                    boxShadow: sede.featured ? '0 0 25px rgba(255, 0, 204, 0.45), 0 0 50px rgba(138, 43, 226, 0.3)' : 'none'
+                                    border: '2px solid rgba(255, 0, 204, 0.8)',
+                                    boxShadow: '0 0 25px rgba(255, 0, 204, 0.45), 0 0 50px rgba(138, 43, 226, 0.3)'
                                 }}
                             >
                                 <div className="p-4">
@@ -72,7 +70,7 @@ function Location() {
                                     title={`Mapa ${sede.name}`}
                                     src={`https://maps.google.com/maps?q=${encodeURIComponent(sede.query)}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
                                     width="100%"
-                                    style={{ border: 0, flexGrow: 1, minHeight: sede.featured ? '360px' : '300px' }}
+                                    style={{ border: 0, flexGrow: 1, minHeight: '340px' }}
                                     allowFullScreen=""
                                     loading="lazy"
                                     referrerPolicy="no-referrer-when-downgrade"
