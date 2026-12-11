@@ -9,7 +9,8 @@ const sedes = [
         street: 'Av. Cabildo 3461',
         area: 'Núñez, CABA',
         days: 'Miércoles y viernes',
-        query: 'Av Cabildo 3461, Nuñez, CABA, Argentina'
+        query: 'Av Cabildo 3461, Nuñez, CABA, Argentina',
+        isNew: true
     },
     {
         name: 'Sede San Justo',
@@ -38,7 +39,17 @@ function Location() {
                                 }}
                             >
                                 <div className="p-4">
-                                    <h3 className="fw-bold text-neon-pink mb-3">{sede.name}</h3>
+                                    <h3 className="fw-bold text-neon-pink mb-3 d-flex align-items-center flex-wrap gap-2">
+                                        {sede.name}
+                                        {sede.isNew && (
+                                            <span
+                                                className="badge rounded-pill text-white fs-6"
+                                                style={{ background: 'linear-gradient(45deg, #ff00cc, #8a2be2)', boxShadow: '0 0 10px rgba(255, 0, 204, 0.6)', letterSpacing: '1px' }}
+                                            >
+                                                ✨ NUEVA
+                                            </span>
+                                        )}
+                                    </h3>
                                     <p className="mb-2 d-flex align-items-start">
                                         <FaMapMarkerAlt className="fs-5 me-3 mt-1 text-secondary flex-shrink-0" />
                                         <span>{sede.street}<br /><span className="text-white-50">{sede.area}</span></span>
